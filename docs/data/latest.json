@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Compliance Canary",
-    "last_updated": "2026-12-09",
-    "as_of_date": "2026-12-09",
-    "export_generated_at": "2026-12-09T09:30:02.047Z",
+    "last_updated": "2026-12-10",
+    "as_of_date": "2026-12-10",
+    "export_generated_at": "2026-12-10T09:30:02.051Z",
     "version": "2.0",
     "methodology_version": "finance-demand-v2",
     "next_update": "daily at 03:00 America/Chicago"
@@ -15,7 +15,7 @@
     "cohort": "crypto-baseline-v1"
   },
   "headline": {
-    "value": 225,
+    "value": 226,
     "label": "Credential and control mentions in crypto-native finance JDs active in the last 90 days (categories overlap)",
     "n_jds": 168
   },
@@ -24,7 +24,7 @@
     "n_matching_jds": 102,
     "n_jds": 168,
     "n_companies": 50,
-    "matching_companies": 35
+    "matching_companies": 36
   },
   "blockchain_requirements": {
     "value": 0.2619,
@@ -38,13 +38,13 @@
       "credential": "cpa",
       "n": 76,
       "pct": 0.4524,
-      "n_companies": 28
+      "n_companies": 29
     },
     {
       "credential": "gaap-asc",
-      "n": 59,
-      "pct": 0.3512,
-      "n_companies": 26
+      "n": 60,
+      "pct": 0.3571,
+      "n_companies": 27
     },
     {
       "credential": "sox",
@@ -54,15 +54,15 @@
     },
     {
       "credential": "big4",
-      "n": 32,
-      "pct": 0.1905,
-      "n_companies": 17
+      "n": 33,
+      "pct": 0.1964,
+      "n_companies": 18
     },
     {
       "credential": "finra-sec",
-      "n": 19,
-      "pct": 0.1131,
-      "n_companies": 8
+      "n": 18,
+      "pct": 0.1071,
+      "n_companies": 7
     },
     {
       "credential": "pcaob",
@@ -104,15 +104,15 @@
     },
     {
       "requirement": "custody",
-      "n": 20,
-      "pct": 0.119,
-      "n_companies": 12
+      "n": 19,
+      "pct": 0.1131,
+      "n_companies": 11
     },
     {
       "requirement": "reconciliation",
-      "n": 16,
-      "pct": 0.0952,
-      "n_companies": 13
+      "n": 17,
+      "pct": 0.1012,
+      "n_companies": 14
     },
     {
       "requirement": "integration",
@@ -2352,6 +2352,17 @@
       "unique_matching_jds": 102,
       "pct": 0.6071,
       "matching_companies": 35,
+      "blockchain_matching_jds": 44,
+      "blockchain_pct": 0.2619,
+      "status": "measured"
+    },
+    {
+      "date": "2026-12-10",
+      "total_signals": 226,
+      "n_jds": 168,
+      "unique_matching_jds": 102,
+      "pct": 0.6071,
+      "matching_companies": 36,
       "blockchain_matching_jds": 44,
       "blockchain_pct": 0.2619,
       "status": "measured"
