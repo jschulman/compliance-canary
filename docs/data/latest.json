@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Compliance Canary",
-    "last_updated": "2026-12-14",
-    "as_of_date": "2026-12-14",
-    "export_generated_at": "2026-12-14T09:30:02.602Z",
+    "last_updated": "2026-12-15",
+    "as_of_date": "2026-12-15",
+    "export_generated_at": "2026-12-15T09:30:02.452Z",
     "version": "2.0",
     "methodology_version": "finance-demand-v2",
     "next_update": "daily at 03:00 America/Chicago"
@@ -15,20 +15,20 @@
     "cohort": "crypto-baseline-v1"
   },
   "headline": {
-    "value": 215,
+    "value": 213,
     "label": "Credential and control mentions in crypto-native finance JDs active in the last 90 days (categories overlap)",
     "n_jds": 165
   },
   "prevalence": {
-    "value": 0.6121,
-    "n_matching_jds": 101,
+    "value": 0.6061,
+    "n_matching_jds": 100,
     "n_jds": 165,
     "n_companies": 49,
     "matching_companies": 36
   },
   "blockchain_requirements": {
-    "value": 0.2545,
-    "n_matching_jds": 42,
+    "value": 0.2606,
+    "n_matching_jds": 43,
     "n_jds": 165,
     "n_companies": 49,
     "matching_companies": 22
@@ -42,8 +42,8 @@
     },
     {
       "credential": "gaap-asc",
-      "n": 57,
-      "pct": 0.3455,
+      "n": 56,
+      "pct": 0.3394,
       "n_companies": 27
     },
     {
@@ -54,8 +54,8 @@
     },
     {
       "credential": "big4",
-      "n": 30,
-      "pct": 0.1818,
+      "n": 29,
+      "pct": 0.1758,
       "n_companies": 17
     },
     {
@@ -98,9 +98,9 @@
   "by_blockchain_requirement": [
     {
       "requirement": "controls",
-      "n": 26,
-      "pct": 0.1576,
-      "n_companies": 9
+      "n": 27,
+      "pct": 0.1636,
+      "n_companies": 10
     },
     {
       "requirement": "custody",
@@ -2409,6 +2409,17 @@
       "matching_companies": 36,
       "blockchain_matching_jds": 42,
       "blockchain_pct": 0.2545,
+      "status": "measured"
+    },
+    {
+      "date": "2026-12-15",
+      "total_signals": 213,
+      "n_jds": 165,
+      "unique_matching_jds": 100,
+      "pct": 0.6061,
+      "matching_companies": 36,
+      "blockchain_matching_jds": 43,
+      "blockchain_pct": 0.2606,
       "status": "measured"
     }
   ]
