@@ -1,85 +1,85 @@
 {
   "metadata": {
     "source": "Compliance Canary",
-    "last_updated": "2026-12-15",
-    "as_of_date": "2026-12-15",
-    "export_generated_at": "2026-12-15T09:30:02.452Z",
+    "last_updated": "2026-12-16",
+    "as_of_date": "2026-12-16",
+    "export_generated_at": "2026-12-16T09:30:02.351Z",
     "version": "2.0",
     "methodology_version": "finance-demand-v2",
     "next_update": "daily at 03:00 America/Chicago"
   },
   "sample": {
-    "n_jds": 165,
-    "n_companies": 49,
+    "n_jds": 168,
+    "n_companies": 51,
     "window_days": 90,
     "cohort": "crypto-baseline-v1"
   },
   "headline": {
-    "value": 213,
+    "value": 217,
     "label": "Credential and control mentions in crypto-native finance JDs active in the last 90 days (categories overlap)",
-    "n_jds": 165
+    "n_jds": 168
   },
   "prevalence": {
-    "value": 0.6061,
-    "n_matching_jds": 100,
-    "n_jds": 165,
-    "n_companies": 49,
-    "matching_companies": 36
+    "value": 0.6012,
+    "n_matching_jds": 101,
+    "n_jds": 168,
+    "n_companies": 51,
+    "matching_companies": 37
   },
   "blockchain_requirements": {
-    "value": 0.2606,
-    "n_matching_jds": 43,
-    "n_jds": 165,
-    "n_companies": 49,
-    "matching_companies": 22
+    "value": 0.2619,
+    "n_matching_jds": 44,
+    "n_jds": 168,
+    "n_companies": 51,
+    "matching_companies": 23
   },
   "by_credential": [
     {
       "credential": "cpa",
-      "n": 74,
-      "pct": 0.4485,
-      "n_companies": 29
+      "n": 75,
+      "pct": 0.4464,
+      "n_companies": 30
     },
     {
       "credential": "gaap-asc",
-      "n": 56,
-      "pct": 0.3394,
-      "n_companies": 27
+      "n": 57,
+      "pct": 0.3393,
+      "n_companies": 28
     },
     {
       "credential": "sox",
-      "n": 33,
-      "pct": 0.2,
-      "n_companies": 13
+      "n": 34,
+      "pct": 0.2024,
+      "n_companies": 14
     },
     {
       "credential": "big4",
-      "n": 29,
-      "pct": 0.1758,
-      "n_companies": 17
+      "n": 30,
+      "pct": 0.1786,
+      "n_companies": 18
     },
     {
       "credential": "finra-sec",
       "n": 16,
-      "pct": 0.097,
+      "pct": 0.0952,
       "n_companies": 7
     },
     {
       "credential": "pcaob",
       "n": 2,
-      "pct": 0.0121,
+      "pct": 0.0119,
       "n_companies": 1
     },
     {
       "credential": "msb-mtl",
       "n": 2,
-      "pct": 0.0121,
+      "pct": 0.0119,
       "n_companies": 1
     },
     {
       "credential": "nydfs",
       "n": 1,
-      "pct": 0.0061,
+      "pct": 0.006,
       "n_companies": 1
     },
     {
@@ -99,25 +99,25 @@
     {
       "requirement": "controls",
       "n": 27,
-      "pct": 0.1636,
+      "pct": 0.1607,
       "n_companies": 10
     },
     {
       "requirement": "custody",
-      "n": 17,
-      "pct": 0.103,
-      "n_companies": 11
+      "n": 18,
+      "pct": 0.1071,
+      "n_companies": 12
     },
     {
       "requirement": "reconciliation",
-      "n": 15,
-      "pct": 0.0909,
-      "n_companies": 14
+      "n": 16,
+      "pct": 0.0952,
+      "n_companies": 15
     },
     {
       "requirement": "integration",
       "n": 7,
-      "pct": 0.0424,
+      "pct": 0.0417,
       "n_companies": 6
     },
     {
@@ -2420,6 +2420,17 @@
       "matching_companies": 36,
       "blockchain_matching_jds": 43,
       "blockchain_pct": 0.2606,
+      "status": "measured"
+    },
+    {
+      "date": "2026-12-16",
+      "total_signals": 217,
+      "n_jds": 168,
+      "unique_matching_jds": 101,
+      "pct": 0.6012,
+      "matching_companies": 37,
+      "blockchain_matching_jds": 44,
+      "blockchain_pct": 0.2619,
       "status": "measured"
     }
   ]
