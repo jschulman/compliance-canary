@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Compliance Canary",
-    "last_updated": "2026-12-18",
-    "as_of_date": "2026-12-18",
-    "export_generated_at": "2026-12-18T09:30:02.059Z",
+    "last_updated": "2026-12-19",
+    "as_of_date": "2026-12-19",
+    "export_generated_at": "2026-12-19T09:30:02.873Z",
     "version": "2.0",
     "methodology_version": "finance-demand-v2",
     "next_update": "daily at 03:00 America/Chicago"
@@ -15,7 +15,7 @@
     "cohort": "crypto-baseline-v1"
   },
   "headline": {
-    "value": 218,
+    "value": 217,
     "label": "Credential and control mentions in crypto-native finance JDs active in the last 90 days (categories overlap)",
     "n_jds": 169
   },
@@ -60,8 +60,8 @@
     },
     {
       "credential": "finra-sec",
-      "n": 16,
-      "pct": 0.0947,
+      "n": 15,
+      "pct": 0.0888,
       "n_companies": 7
     },
     {
@@ -2447,6 +2447,17 @@
     {
       "date": "2026-12-18",
       "total_signals": 218,
+      "n_jds": 169,
+      "unique_matching_jds": 102,
+      "pct": 0.6036,
+      "matching_companies": 37,
+      "blockchain_matching_jds": 44,
+      "blockchain_pct": 0.2604,
+      "status": "measured"
+    },
+    {
+      "date": "2026-12-19",
+      "total_signals": 217,
       "n_jds": 169,
       "unique_matching_jds": 102,
       "pct": 0.6036,
