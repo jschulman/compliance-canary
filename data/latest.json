@@ -1,9 +1,9 @@
 {
   "metadata": {
     "source": "Compliance Canary",
-    "last_updated": "2026-12-24",
-    "as_of_date": "2026-12-24",
-    "export_generated_at": "2026-12-24T09:30:02.066Z",
+    "last_updated": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "export_generated_at": "2026-12-25T09:30:03.064Z",
     "version": "2.0",
     "methodology_version": "finance-demand-v2",
     "next_update": "daily at 03:00 America/Chicago"
@@ -2512,6 +2512,17 @@
     },
     {
       "date": "2026-12-24",
+      "total_signals": 207,
+      "n_jds": 163,
+      "unique_matching_jds": 97,
+      "pct": 0.5951,
+      "matching_companies": 37,
+      "blockchain_matching_jds": 43,
+      "blockchain_pct": 0.2638,
+      "status": "measured"
+    },
+    {
+      "date": "2026-12-25",
       "total_signals": 207,
       "n_jds": 163,
       "unique_matching_jds": 97,
